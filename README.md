@@ -26,8 +26,8 @@ d'origine sont gardées et peuvent être remises sur la PS5 à tout moment.
   - **Mac** : macOS 11 ou plus récent, processeur Intel ou Apple (M1, M2, M3, M4…). C'est la même app pour les deux.
   - **Windows** : Windows 10 ou 11, 64 bits.
 
-Nexus Mod Menu tourne sur ton ordinateur et s'ouvre dans ton navigateur. Il ne peut pas marcher depuis un site en ligne,
-car ta PS5 doit le trouver sur ton réseau.
+Nexus Mod Menu est une vraie app : elle s'ouvre dans sa propre fenêtre, sans navigateur, et n'a besoin de rien
+d'autre (pas besoin d'installer Python). Elle doit tourner sur ton ordinateur, car ta PS5 doit la trouver sur ton réseau.
 
 ## Installer sur Mac
 
@@ -39,7 +39,7 @@ car ta PS5 doit le trouver sur ton réseau.
    - Confirme avec **Ouvrir** et ton mot de passe.
    - Sur macOS 12 à 14, tu peux aussi faire **clic droit sur l'app → Ouvrir → Ouvrir**.
 4. Quand macOS demande l'accès aux **appareils du réseau local**, clique sur **Autoriser**. Sans ça, ta PS5 ne trouvera pas le Mac.
-5. Ton navigateur s'ouvre sur Nexus Mod Menu. L'app n'a pas d'icône dans le Dock : pour la fermer, clique sur **Quitter** dans la page.
+5. Nexus Mod Menu s'ouvre dans sa fenêtre. Pour quitter, ferme la fenêtre ou fais **Cmd + Q**.
 
 <details>
 <summary>macOS dit que l'app « est endommagée » ou ne propose pas « Ouvrir quand même »</summary>
@@ -60,15 +60,18 @@ Ouvre ensuite l'app normalement.
 3. Dans le dossier **Nexus Mod Menu**, double-clique sur **Nexus Mod Menu.exe**.
 4. Si **Windows SmartScreen** apparaît (« Windows a protégé votre ordinateur »), clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 5. Quand le **Pare-feu Windows** le demande, coche **Réseaux privés** et clique sur **Autoriser l'accès**. Sans ça, ta PS5 ne trouvera pas le PC.
-6. Ton navigateur s'ouvre sur Nexus Mod Menu. Pour fermer l'app, clique sur **Quitter** dans la page.
+6. Nexus Mod Menu s'ouvre dans sa fenêtre. Pour quitter, ferme la fenêtre.
+
+> La fenêtre utilise **Microsoft Edge WebView2**, déjà présent sur Windows 10 et 11 à jour. S'il manque, l'app s'ouvre
+> dans ton navigateur à la place, ou installe-le depuis [la page de Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/).
 
 > Ton réseau doit être réglé en **Privé** dans Windows (Paramètres → Réseau et Internet → ton Wi-Fi ou Ethernet → Type de profil réseau → **Privé**).
 
 ## Utiliser Nexus Mod Menu
 
-1. **Lance l'app** sur ton ordinateur. La page s'ouvre dans ton navigateur.
+1. **Lance l'app** sur ton ordinateur.
 2. **Récupère ta sauvegarde** : sur la PS5, va dans **Paramètres → Système → Logiciel système → Transfert de données**, puis choisis **Nexus Mod Menu** quand la PS5 cherche l'autre console. Suis ce que la page t'indique (elle te dit quand appuyer sur le bouton d'alimentation de la PS5).
-3. **Modifie** ce que tu veux dans la page, puis enregistre.
+3. **Modifie** ce que tu veux dans l'app, puis enregistre.
 4. **Renvoie la sauvegarde** : supprime d'abord la sauvegarde GTA VI sur la PS5 (la page te montre où), puis rouvre **Transfert de données** et choisis à nouveau Nexus Mod Menu.
 5. Lance GTA VI et charge la sauvegarde modifiée.
 
