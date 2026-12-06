@@ -5,7 +5,7 @@
 <p align="center">Éditeur gratuit de sauvegardes du mode histoire de <b>GTA VI sur PS5</b>, sans jailbreak.</p>
 
 <p align="center">
-  <a href="https://github.com/sportback57k/Nexus-Mod-Menu/releases/latest/download/NexusModMenu-macos-universal.zip"><b>⬇ Télécharger pour Mac</b></a>
+  <a href="https://github.com/sportback57k/Nexus-Mod-Menu/releases/latest/download/NexusModMenu-macos-universal.dmg"><b>⬇ Télécharger pour Mac</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/sportback57k/Nexus-Mod-Menu/releases/latest/download/NexusModMenu-windows-x64.zip"><b>⬇ Télécharger pour Windows</b></a>
 </p>
@@ -31,8 +31,8 @@ d'autre (pas besoin d'installer Python). Elle doit tourner sur ton ordinateur, c
 
 ## Installer sur Mac
 
-1. Télécharge **[NexusModMenu-macos-universal.zip](https://github.com/sportback57k/Nexus-Mod-Menu/releases/latest/download/NexusModMenu-macos-universal.zip)** et ouvre-le : tu obtiens **Nexus Mod Menu.app**.
-2. Glisse **Nexus Mod Menu.app** dans ton dossier **Applications**.
+1. Télécharge **[NexusModMenu-macos-universal.dmg](https://github.com/sportback57k/Nexus-Mod-Menu/releases/latest/download/NexusModMenu-macos-universal.dmg)** et double-clique dessus.
+2. Dans la fenêtre qui s'ouvre, glisse **Nexus Mod Menu** sur le dossier **Applications**. Tu peux ensuite éjecter le disque « Nexus Mod Menu » et supprimer le .dmg.
 3. **La première fois**, macOS bloque l'app, car elle ne vient pas de l'App Store :
    - Double-clique sur l'app, puis clique sur **OK** (ou **Terminé**) dans le message.
    - Ouvre **Réglages Système → Confidentialité et sécurité**, descends tout en bas et clique sur **Ouvrir quand même**.
